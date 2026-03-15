@@ -1,0 +1,8 @@
+# ${VALUES} need to replaced with real values
+
+type: terraform
+terraformSpec:
+  stackfolder:stack
+awsProps:
+  backendAcct: 702252493868
+  targetAcct: <<change>>
